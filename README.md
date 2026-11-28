@@ -4,14 +4,15 @@
 
 ## About Me
 
-- **Now:** AIOps / AI at **Nordex**, the first pure-AI profile in Operations. I map operational processes, find where AI fits, and build the solutions with real data and real users, working closely with teams all over the world. I also bring AI insight to every level of the company.
+- **Now:** AI Engineer at **Nordex** (university talent programme), the first AI profile in Operations. I design the architecture of our AI applications and build them, present them to VPs and senior management, and help colleagues across the company use AI, working with teams all over the world. Currently building a request-tracking app that replaces an email-based process between departments (10+ users): clearly defined phases, a faster process, a full trace of every action, and KPIs that are measurable for the first time (request volume, first-time-right rate, changes made without notice) from messy, non-standardised data merged in Databricks and analysed in Python.
 - **Before:** LLM Engineer intern at **Diverger**, where I built an interview-preparation chatbot (Gemini, RAG, FastAPI, Redis).
-- **BSc in Artificial Intelligence**, Universidade da Coruña (2026). Thesis: **autonomous agents in Minecraft**, comparing HTN planning, imitation learning and reinforcement learning in a complex 3D environment with restricted (human-like) information.
+- **BSc in Artificial Intelligence**, Universidade da Coruña (2022–2026). Thesis: **autonomous agents in Minecraft**, comparing HTN planning, imitation learning and reinforcement learning in a complex 3D environment with restricted (human-like) information.
 - I like building things end to end: from SOTA LLM architectures and DL models to the software engineering that turns them into useful, robust and interesting tools.
 
-Always happy to talk about any AI or CS topic. Open to hybrid or remote positions.
+Into all kinds of AI (agents, LLMs, ML, RL and whatever comes next) and always building with the newest tools in the industry. Happy to talk about AI engineering roles, or about AI in general.
 
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:pablochantadasaborido@gmail.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-B83A1B?style=for-the-badge&logoColor=white)](https://pablochantada.github.io)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pablo-chantada/)
 
 ## Tech Stack
@@ -51,34 +52,31 @@ Always happy to talk about any AI or CS topic. Open to hybrid or remote position
 
 ## Featured Projects
 
+### [VaultSearch](https://github.com/pabloChantada/vault-search) | *Local RAG, personal knowledge search*
+
+> Local, RAG-style search for Obsidian vaults. A TUI with live results and preview, a CLI, and an MCP server so Claude or any MCP client can search and read your notes. The index updates when a note is saved; median search 6 ms (p95 12 ms) on a 426-note vault.
+
 ### [League of Legends Live Win Predictor](https://github.com/pabloChantada/LeaguePredictor) | *Full-stack ML*
 
-> Win probability updated every minute of a live game, read from Riot's Live Client Data API. Gradient Boosting model trained on ~8,000 real ranked matches, served with FastAPI, with CI, test coverage and Sentry monitoring.
-> **[Live dashboard](https://chantaclown-leaguepredictor.streamlit.app/)** | **[API](https://league-of-legends-win-predictor.onrender.com)**
-
-### [VaultSearch](https://github.com/pabloChantada/vault-search) | *Developer tool*
-
-> Local, RAG-style search for Obsidian vaults that I use every day. The index stays up to date as you edit notes, and you can search three ways: a TUI with live results and note preview (~6 ms per search, so results follow every keystroke), a CLI, and an MCP server so Claude or any MCP client can search and read your notes. Fully local, with CI.
+> Win probability updated every minute of a live game, read from Riot's Live Client Data API. Gradient Boosting trained on ~8,000 ranked matches (ROC-AUC 0.84, split by match to avoid leakage), served with FastAPI, with CI, test coverage and Sentry monitoring.
+> **[Live dashboard](https://chantaclown-leaguepredictor.streamlit.app/)**
 
 ### [Autonomous Agents in Minecraft](https://github.com/pabloChantada/MinecraftAgents) | *Bachelor's thesis*
 
-> HTN planning vs imitation learning vs reinforcement learning on the same woodcutting task. DQN/PPO/SAC and ResNet/ViT/GRU/ConvLSTM models built from scratch in PyTorch. Result: HTN 100% ≫ best IL agent 52% ≫ best RL agent 12%. Learned agents were limited mostly by training time and task complexity.
+> HTN planning vs imitation learning vs reinforcement learning on the same woodcutting task, seeing only what a player sees. Custom CNN-GRU/ConvLSTM and pretrained ViT for imitation, DQN/PPO/SAC for RL, all in PyTorch. Success over 50 episodes: HTN 100% (hand-written ceiling), best imitation agent 52%, best RL agent 12%.
 
-### [Interview Generator](https://github.com/pabloChantada/InterviewGenerator) | *LLM + RAG*
+### [Kowloon Walled City](https://github.com/pabloChantada/MBA) | *Agent-based model, emergent behaviour*
 
-> Technical-interview simulator: generates questions with an LLM over a RAG pipeline, scores each answer on four NLP metrics and adapts the difficulty in real time. FastAPI, LangChain, ChromaDB, Redis.
-
-### [JobHunterAgent](https://github.com/pabloChantada/JobHunterAgent) | *LLM automation*
-
-> Scrapes job offers, scores them against a CV with RAG and structured LLM outputs, and drafts a cover letter for the good matches. Also sends a daily email with the job offers. Dockerised, orchestrated with n8n, with CI and coverage.
+> Simulation of the Kowloon Walled City where agents with five roles follow local rules under scarce resources and weak policing; districts, criminal groups and demographic cycles emerge with no central control (29 → 441 buildings and up to ~31,000 people in the baseline run). Unity/C# with ABMU, documented with the ODD protocol and compared across four scenarios.
 
 ## More Projects
 
 | Project | What it is |
 | --- | --- |
-| [Clipper](https://github.com/pabloChantada/Clipper) | Long video → vertical short clips: Whisper transcription, LLM clip selection, word-by-word captions, speaker-following 9:16 crop. |
+| [JobHunterAgent](https://github.com/pabloChantada/JobHunterAgent) | Scheduled LLM pipeline that ranks new job listings against a profile and drafts letters for the best matches. LangChain, ChromaDB, n8n, Docker. |
+| [Interview Generator](https://github.com/pabloChantada/InterviewGenerator) | Technical-interview simulator: RAG question generation, answers graded on four NLP metrics, difficulty that adapts in real time. |
 | [voicechange](https://github.com/pabloChantada/voicechange) | Real-time voice changer for Windows: DSP presets and RVC voice models on GPU. |
-| [Kowloon Walled City ABM](https://github.com/pabloChantada/MBA) | Agent-based simulation in Unity/C# where specialisation, criminal groups and demographic cycles emerge from local rules. |
+| [Clipper](https://github.com/pabloChantada/Clipper) | Long video → vertical short clips: Whisper transcription, an LLM picks the passages (segment indices, never timestamps), word-by-word captions and a 9:16 crop that follows the speaker. |
 | [Symbolic Regression: Airfoil Noise](https://github.com/pabloChantada/SymbolicRegressionAirfoil) | PySR vs black-box models, trading accuracy for an explicit, readable equation. |
 
 ## Stats
